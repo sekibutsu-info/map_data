@@ -1106837,6 +1106837,246 @@
                 "photo_date": "2026-11-27",
                 "mesh_code": 57401543
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43503,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.217455,
+                    37.15025
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-11-28",
+                "address": "福島県白河市豊地",
+                "city_code": 7205,
+                "place": "天照皇大神熊野神社 参道入り口",
+                "type": [
+                    "月待塔",
+                    "十九夜塔"
+                ],
+                "built_year": "享保八年",
+                "built_year_ce": 1723,
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「十九夜念佛講中」"
+                ],
+                "image": [
+                    "Z2yrNKSlZQcGxjRHAcqNb8ZzAE1OoWDj3dvZFhNM.jpg",
+                    "QJqH6Gxu0pqDm2tDSiiOcu2HMZFY1PfYcUUJTKDu.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55405187,
+                "figure": "如意輪観音"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43504,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.217459,
+                    37.15025
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-11-28",
+                "address": "福島県白河市豊地",
+                "city_code": 7205,
+                "place": "天照皇大神熊野神社 参道入り口",
+                "type": [
+                    "道祖神塔"
+                ],
+                "built_year": "寛政十年",
+                "built_year_ce": 1798,
+                "image": [
+                    "9cQre6a61Cn51c1fEEwyWN3MOtfon9EGJ7hcCXFh.jpg",
+                    "UXFdF00u6l2sV9EaYyhNshQbQart5BJkYTPMtZsy.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55405187
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43505,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.217466,
+                    37.150267
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-11-28",
+                "address": "福島県白河市豊地",
+                "city_code": 7205,
+                "place": "天照皇大神熊野神社 参道入り口",
+                "type": [
+                    "月待塔",
+                    "十九夜塔"
+                ],
+                "built_year": "文政七甲申年",
+                "built_year_ce": 1824,
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「十九夜供養」"
+                ],
+                "image": [
+                    "cGaegp6qwyEE99AZ9oSeqIV2dPGFylfQf0b2ZFoU.jpg",
+                    "a5dz5utiBhZ8HwA9xMEXWzsixrQkIXGFMPdbMObj.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55405187
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43506,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.217469,
+                    37.150269
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-11-28",
+                "address": "福島県白河市豊地",
+                "city_code": 7205,
+                "place": "天照皇大神熊野神社 参道入り口",
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "built_year": "文政五壬午年",
+                "built_year_ce": 1822,
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「二十三夜塔」"
+                ],
+                "image": [
+                    "TwRujkVPM1gII1u8BJlIH2twQt9DMmkqSotSmU4p.jpg",
+                    "tozDQQIgfFdFljy1cP6pXagQ1joZLz58tdC81Bem.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55405187
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43507,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.217469,
+                    37.15027
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-11-28",
+                "address": "福島県白河市豊地",
+                "city_code": 7205,
+                "place": "天照皇大神熊野神社 参道入り口",
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "built_year": "寛延元年",
+                "built_year_ce": 1748,
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「廿三夜供養」"
+                ],
+                "image": [
+                    "IzSN3Wza1ILclNsfJjmdRZOVYmqPlhzSYt1vqacL.jpg",
+                    "JhmqMLNDu8A0gWxsrv1RWDFT6u2wMYex8Yebt3aV.jpg",
+                    "mdCGvjI84dkbYEB5in6bdC7ZyPl2mJewGFgBNfG5.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55405187
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43508,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.219995,
+                    37.216657
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-11-28",
+                "address": "福島県白河市大信下小屋",
+                "city_code": 7205,
+                "place": "正福寺",
+                "type": [
+                    "日待塔",
+                    "庚申塔"
+                ],
+                "comment": [
+                    "「庚申供養塔」"
+                ],
+                "image": [
+                    "hqtHUQkKKinHOwQTt27UOzrEnuDOagldGpaPW1oy.jpg",
+                    "3psvrysdinNy4qiW2ym2oagskLpt6lozvwtfM0M0.jpg",
+                    "G7gN1rCyunosAsvfVxuTEeDQMBicJz7Y0XTC7WMb.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55406157
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43509,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.720349,
+                    35.693848
+                ]
+            },
+            "properties": {
+                "contributor": "やぶじ～３",
+                "created_at": "2026-11-28",
+                "address": "東京都新宿区住吉町１０",
+                "city_code": 13104,
+                "place": "安養寺",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "延寶五丁巳年六月十五日",
+                "built_year_ce": 1677,
+                "comment": [
+                    "奉造立庚申供養 　三猿"
+                ],
+                "image": [
+                    "kCIjDcGNnRDF1wyPNY6MTXg2J4waCyLa5x57z87s.jpg",
+                    "PnRLN3F9jXs2w3IgRhW0sE8sKEjXGKR5ZLMu50Q6.jpg",
+                    "DhwF0EEnCWGba0yDeWPk7tFJgPwL1uECKzQ4Qw4f.jpg"
+                ],
+                "photo_date": "2026-11-27",
+                "mesh_code": 53394537
+            }
         }
     ]
 }
