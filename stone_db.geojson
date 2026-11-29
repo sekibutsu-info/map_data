@@ -1107077,6 +1107077,100 @@
                 "photo_date": "2026-11-27",
                 "mesh_code": 53394537
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43510,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.716857,
+                    35.692393
+                ]
+            },
+            "properties": {
+                "contributor": "やぶじ～３",
+                "created_at": "2026-11-29",
+                "address": "東京都新宿区富久町４",
+                "city_code": 13104,
+                "place": "自證院",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "貞享三丙寅暦三月六日",
+                "built_year_ce": 1686,
+                "figure": "青面金剛",
+                "comment": [
+                    "角柱型　合掌二臂"
+                ],
+                "image": [
+                    "8LaDkTlV0q5g5YPqdu42PHb39SxGFDe1yBwsk7Hp.jpg",
+                    "nmTazROfiOc9k8iVSlwEvvESG0t0hS6mDEoK1PgZ.jpg"
+                ],
+                "photo_date": "2026-11-27",
+                "mesh_code": 53394537
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43511,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.716846,
+                    35.692393
+                ]
+            },
+            "properties": {
+                "contributor": "やぶじ～３",
+                "created_at": "2026-11-29",
+                "address": "東京都新宿区富久町４",
+                "city_code": 13104,
+                "place": "自證院",
+                "type": [
+                    "庚申塔"
+                ],
+                "comment": [
+                    "笠付角柱型（笠欠）　「庚申講供養寶塔」　　現世安穏後生善處"
+                ],
+                "image": [
+                    "sIUdL6bb3pX73rP4hNwzgADNSLMqQbfQagojTLgb.jpg",
+                    "U9yYDZqPxw1HyC9540j0kMQhQoNkSJEgkj1esyV3.jpg"
+                ],
+                "photo_date": "2026-11-27",
+                "mesh_code": 53394537
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43512,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.716846,
+                    35.692393
+                ]
+            },
+            "properties": {
+                "contributor": "やぶじ～３",
+                "created_at": "2026-11-29",
+                "address": "東京都新宿区富久町４",
+                "city_code": 13104,
+                "place": "自證院",
+                "type": [
+                    "庚申塔"
+                ],
+                "figure": "青面金剛",
+                "comment": [
+                    "笠付角柱型（笠欠）　日月邪鬼"
+                ],
+                "image": [
+                    "iDzUwnHQHJhHur8WMCgcFV4PrToG3Gl8HnRAetI4.jpg",
+                    "3N1QWcQxXwbYgDPtfUh5jA8cxqCqykFJOSxDptJe.jpg"
+                ],
+                "photo_date": "2026-11-27",
+                "mesh_code": 53394537
+            }
         }
     ]
 }
