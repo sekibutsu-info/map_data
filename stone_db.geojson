@@ -1107237,6 +1107237,95 @@
                 "photo_date": "2026-12-01",
                 "mesh_code": 52406165
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43515,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.004116,
+                    35.773523
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-02",
+                "address": "千葉県鎌ケ谷市中央２丁目３",
+                "city_code": 12224,
+                "place": "初富共同墓地",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "明治19",
+                "built_year_ce": 1886,
+                "image": [
+                    "TvnH4iFpjfYSOk7dnB6SLgP0ohdtMJv2T5QbSaoc.jpg",
+                    "YbS0CBP1w7FRRZzfojwa6MSX1yxHQpPXgTYZA5Kk.jpg"
+                ],
+                "photo_date": "2026-11-20",
+                "mesh_code": 53405020
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43516,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.193572,
+                    35.214972
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-02",
+                "address": "千葉県夷隅郡大多喜町面白",
+                "city_code": 12441,
+                "place": "山神社向かい路傍",
+                "type": [
+                    "十九夜塔"
+                ],
+                "built_year": "文化元年",
+                "built_year_ce": 1804,
+                "figure": "如意輪観音",
+                "image": [
+                    "TiEx9QuI7moWkrNXrobFTdjU0udBMgrOOBvzrC99.jpg",
+                    "RiZiJZfRhfcmrIQCkjOZEPIZ1wzNuahJsmA4yKjM.jpg"
+                ],
+                "photo_date": "2026-11-22",
+                "mesh_code": 52406155
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43517,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.010983,
+                    35.754888
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-02",
+                "address": "千葉県鎌ケ谷市鎌ケ谷４丁目９",
+                "city_code": 12224,
+                "place": "延命寺",
+                "type": [
+                    "十九夜塔"
+                ],
+                "built_year": "享保14",
+                "built_year_ce": 1729,
+                "figure": "如意輪観音",
+                "image": [
+                    "H8QtRvHtTwGfuDDeWOi2EGhSYGSdDaSmQsDy0Ubi.jpg",
+                    "TyUvojRlonvlb2G7fbMY9f2xaKAsQztJ7nGX4Q6R.jpg"
+                ],
+                "photo_date": "2026-11-20",
+                "mesh_code": 53405000
+            }
         }
     ]
 }
