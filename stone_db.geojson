@@ -1107326,6 +1107326,297 @@
                 "photo_date": "2026-11-20",
                 "mesh_code": 53405000
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43518,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.010983,
+                    35.754888
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-02",
+                "address": "千葉県鎌ケ谷市鎌ケ谷４丁目９",
+                "city_code": 12224,
+                "place": "延命寺",
+                "type": [
+                    "巳待塔"
+                ],
+                "built_year": "大正13",
+                "built_year_ce": 1924,
+                "image": [
+                    "fhIenKCSsLeD2JJpN8eti3B7z61NAZg0A5wYXX0k.jpg"
+                ],
+                "photo_date": "2026-11-20",
+                "mesh_code": 53405000
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43519,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.010983,
+                    35.754888
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-02",
+                "address": "千葉県鎌ケ谷市鎌ケ谷４丁目９",
+                "city_code": 12224,
+                "place": "延命寺",
+                "type": [
+                    "巳待塔"
+                ],
+                "built_year": "昭和5",
+                "built_year_ce": 1930,
+                "image": [
+                    "U4rmfbbQlectKwP36bpmsB25A8TiZSc3mJoe8EiO.jpg",
+                    "Ng8w2KxHTttNECNu6qmhQLgiDxpgG2v2EgDjap4t.jpg"
+                ],
+                "photo_date": "2026-11-20",
+                "mesh_code": 53405000
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43520,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.005173,
+                    35.763977
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-02",
+                "address": "千葉県鎌ケ谷市右京塚７",
+                "city_code": 12224,
+                "place": "初富右京塚神社",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "昭和9",
+                "built_year_ce": 1934,
+                "principal": "猿田彦",
+                "image": [
+                    "mchLIz6gP3T0Buw8M1IJbsepmqIXDJYxndEpTtDd.jpg"
+                ],
+                "photo_date": "2026-11-30",
+                "mesh_code": 53405010
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43521,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.220297,
+                    35.847039
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-02",
+                "address": "千葉県印旛郡栄町四ツ谷",
+                "city_code": 12329,
+                "place": "路傍",
+                "type": [
+                    "道祖神塔"
+                ],
+                "built_year": "明和2",
+                "built_year_ce": 1765,
+                "image": [
+                    "UY5i4YMzRWb1mEuUKcSAh8XGFnmRLnqc1VSjeQjq.jpg",
+                    "gRfSQjRuuJoNUmOibpUpHnMTqMnG0EEKZOPY2YvI.jpg"
+                ],
+                "photo_date": "2026-11-15",
+                "mesh_code": 53406117,
+                "tag": [
+                    "石祠型"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43522,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.001364,
+                    35.73081
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-03",
+                "address": "千葉県船橋市金杉２丁目４",
+                "city_code": 12204,
+                "place": "豊受神社",
+                "type": [
+                    "出羽三山塔"
+                ],
+                "built_year": "明治22",
+                "built_year_ce": 1889,
+                "image": [
+                    "nsqriySdeXaoV4SC0sTNLbPxGwfhQituZpSbjlXA.jpg",
+                    "tCSFVlHyZg5Q4zSCFHhKBsPlBQ3DXjI4r01XsgN6.jpg"
+                ],
+                "mesh_code": 53404070
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43523,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.001364,
+                    35.73081
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-03",
+                "address": "千葉県船橋市金杉２丁目４",
+                "city_code": 12204,
+                "type": [
+                    "出羽三山塔"
+                ],
+                "built_year": "平成3",
+                "built_year_ce": 1991,
+                "image": [
+                    "vKg2K3SH7qp2uwVJ4nBtfBqi1MPygZF2e2xW55yQ.jpg",
+                    "y2ePGCnIRbdAbz7hQDuga8XJDGSL7MFQPr2YAVHS.jpg"
+                ],
+                "mesh_code": 53404070
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43524,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.001364,
+                    35.73081
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-03",
+                "address": "千葉県船橋市金杉２丁目４",
+                "city_code": 12204,
+                "place": "豊受神社",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "享保3",
+                "built_year_ce": 1718,
+                "figure": "青面金剛",
+                "image": [
+                    "sLILVlS2fzosil2fpUEVDjHWO1bPReMKvKdLUNJX.jpg",
+                    "f3OtstnFXTHIFptY7QYD5goDsaVF6HsmTPV6sARR.jpg"
+                ],
+                "photo_date": "2026-11-15",
+                "mesh_code": 53404070
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43525,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.001364,
+                    35.73081
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-03",
+                "address": "千葉県船橋市金杉２丁目４",
+                "city_code": 12204,
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "天保11",
+                "built_year_ce": 1840,
+                "principal": "青面金剛",
+                "image": [
+                    "wMwDwwiWvHuyeAqu2Vu4dasUcAXkloWACc1bmMt9.jpg",
+                    "qzL2imslHbAv642l0yU7YNoI2ANwBsyLE05Xmv0u.jpg"
+                ],
+                "mesh_code": 53404070
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43526,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.003499,
+                    35.836759
+                ]
+            },
+            "properties": {
+                "contributor": "かあ",
+                "created_at": "2026-12-03",
+                "address": "千葉県柏市大津ケ丘４丁目２３",
+                "city_code": 12217,
+                "place": "公園",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "文政6",
+                "built_year_ce": 1823,
+                "principal": "猿田彦",
+                "image": [
+                    "JRBgtbkTRA1c2AYr1MFoea9ksgVlmWKdrBqW7Iyy.jpg",
+                    "l2BUqKyT6NhmvdwVwMqrodhbQKFlkphm1vChUHvd.jpg"
+                ],
+                "mesh_code": 53406000
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43527,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.383628,
+                    38.300819
+                ]
+            },
+            "properties": {
+                "contributor": "あべまき",
+                "created_at": "2026-12-03",
+                "address": "山形県山形市大字中里",
+                "city_code": 6201,
+                "type": [
+                    "出羽三山塔",
+                    "湯殿山塔"
+                ],
+                "built_year": "安永五",
+                "built_year_ce": 1776,
+                "image": [
+                    "7TGW9g8BC6CeMonJB6M2nDUH1vwPp2s0u8VOmLVs.jpg"
+                ],
+                "photo_date": "2026-09-13",
+                "mesh_code": 57403360,
+                "sameas": [
+                    7583
+                ]
+            }
         }
     ]
 }
