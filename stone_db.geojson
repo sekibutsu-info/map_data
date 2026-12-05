@@ -1107470,7 +1107470,10 @@
                     "nsqriySdeXaoV4SC0sTNLbPxGwfhQituZpSbjlXA.jpg",
                     "tCSFVlHyZg5Q4zSCFHhKBsPlBQ3DXjI4r01XsgN6.jpg"
                 ],
-                "mesh_code": 53404070
+                "mesh_code": 53404070,
+                "tag": [
+                    "月山中心"
+                ]
             }
         },
         {
@@ -1107497,7 +1107500,10 @@
                     "vKg2K3SH7qp2uwVJ4nBtfBqi1MPygZF2e2xW55yQ.jpg",
                     "y2ePGCnIRbdAbz7hQDuga8XJDGSL7MFQPr2YAVHS.jpg"
                 ],
-                "mesh_code": 53404070
+                "mesh_code": 53404070,
+                "tag": [
+                    "月山中心"
+                ]
             }
         },
         {
@@ -1107616,6 +1107622,36 @@
                 "sameas": [
                     7583
                 ]
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43528,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.357578,
+                    37.17971
+                ]
+            },
+            "properties": {
+                "contributor": "strelitziaaugus",
+                "created_at": "2026-12-05",
+                "address": "福島県西白河郡矢吹町寺内西",
+                "city_code": 7466,
+                "place": "ラウンドアバウト東側",
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "image": [
+                    "sowvJJmFj0hzPfL8sX917oQIPFOIcwBzuhXn6kP5.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 55406218
             }
         }
     ]
