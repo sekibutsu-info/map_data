@@ -1107653,6 +1107653,395 @@
                 "photo_date": "2026-12-05",
                 "mesh_code": 55406218
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43529,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.87096,
+                    36.32322
+                ]
+            },
+            "properties": {
+                "contributor": "qqakko",
+                "created_at": "2026-12-06",
+                "address": "栃木県小山市大字萱橋",
+                "city_code": 9208,
+                "place": "薬王寺",
+                "type": [
+                    "月待塔",
+                    "十六夜塔"
+                ],
+                "built_year": "宝暦二年",
+                "built_year_ce": 1752,
+                "figure": "地蔵",
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "image": [
+                    "4kImJT9iB1C22wMseFEmbcLZjv8NPpYed5Tej6CC.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 54393689
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43530,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.870959,
+                    36.32322
+                ]
+            },
+            "properties": {
+                "contributor": "qqakko",
+                "created_at": "2026-12-06",
+                "address": "栃木県小山市大字萱橋",
+                "city_code": 9208,
+                "place": "薬王寺",
+                "type": [
+                    "月待塔",
+                    "十九夜塔"
+                ],
+                "built_year": "明和二年",
+                "built_year_ce": 1765,
+                "figure": "如意輪観音",
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "image": [
+                    "4EPk5MlJ9AGvr7tf4mkX3pz8xQH05j2rwakeet1F.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 54393689
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43531,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.870959,
+                    36.32322
+                ]
+            },
+            "properties": {
+                "contributor": "qqakko",
+                "created_at": "2026-12-06",
+                "address": "栃木県小山市大字萱橋",
+                "city_code": 9208,
+                "place": "薬王寺",
+                "type": [
+                    "月待塔",
+                    "十九夜塔"
+                ],
+                "built_year": "享保十七年",
+                "built_year_ce": 1732,
+                "figure": "如意輪観音",
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "image": [
+                    "aplqXNSNN9Bo95MFAeCUwY3orbuyWg7SKX2KMsYd.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 54393689
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43532,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.870959,
+                    36.32322
+                ]
+            },
+            "properties": {
+                "contributor": "qqakko",
+                "created_at": "2026-12-06",
+                "address": "栃木県小山市大字萱橋",
+                "city_code": 9208,
+                "place": "薬王寺",
+                "type": [
+                    "月待塔",
+                    "十九夜塔"
+                ],
+                "built_year": "文化六年",
+                "built_year_ce": 1809,
+                "figure": "如意輪観音",
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "image": [
+                    "PJN9mmhQZm84ZqA4c1EGc8lf8ECiLzTVEroRmt86.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 54393689
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43533,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.357589,
+                    37.179706
+                ]
+            },
+            "properties": {
+                "contributor": "すとれちあ丸",
+                "created_at": "2026-12-06",
+                "address": "福島県西白河郡矢吹町寺内西",
+                "city_code": 7466,
+                "place": "ラウンドアバウト東側",
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "image": [
+                    "dzPUcUIt207qQn0Z9xE3qdHbfFqgxRbDXIJiwmgU.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 55406218
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43534,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.357589,
+                    37.179706
+                ]
+            },
+            "properties": {
+                "contributor": "すとれちあ丸",
+                "created_at": "2026-12-06",
+                "address": "福島県西白河郡矢吹町寺内西",
+                "city_code": 7466,
+                "place": "ラウンドアバウト東側",
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "image": [
+                    "eRFSxYplI33o99ysaTrycnMpyQkBRqELbi6dnHru.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 55406218
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43535,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.357589,
+                    37.179706
+                ]
+            },
+            "properties": {
+                "contributor": "すとれちあ丸",
+                "created_at": "2026-12-06",
+                "address": "福島県西白河郡矢吹町寺内西",
+                "city_code": 7466,
+                "place": "ラウンドアバウト東側",
+                "type": [
+                    "湯殿山塔",
+                    "出羽三山塔"
+                ],
+                "image": [
+                    "G344Vqa9o0DSXkrLEfY3582Ub2Tq0faL2yr6JPGr.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 55406218
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43536,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.357573,
+                    37.179719
+                ]
+            },
+            "properties": {
+                "contributor": "すとれちあ丸",
+                "created_at": "2026-12-06",
+                "address": "福島県西白河郡矢吹町寺内西",
+                "city_code": 7466,
+                "place": "ラウンドアバウト東側",
+                "type": [
+                    "日待塔",
+                    "庚申塔"
+                ],
+                "image": [
+                    "cc55gs2rLno0VLh1J1SZQts55AlmjzgFe6hP1ShV.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 55406218
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43537,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.185007,
+                    37.230796
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-12-06",
+                "address": "福島県白河市大信隈戸",
+                "city_code": 7205,
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "built_year": "明和四丁亥年",
+                "built_year_ce": 1767,
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「廿三夜供羪塔」"
+                ],
+                "image": [
+                    "xFgrqtvh5QBx0IzdI49Wq32soqxN5xbUSQNOT93W.jpg",
+                    "ixb88XsSRQtpNoSibogXDVqL4j0pu2udVRkbS20i.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55406174,
+                "place": "神社　参道入り口"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43538,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.185009,
+                    37.2308
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-12-06",
+                "address": "福島県白河市大信隈戸",
+                "city_code": 7205,
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「二十三夜供養」(塔？)"
+                ],
+                "image": [
+                    "wc03VCY4tl3wbxL4lWwjXtGkspPNmLYbDpvYU8mB.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55406174,
+                "place": "神社　参道入り口"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43539,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.18504,
+                    37.230787
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-12-06",
+                "address": "福島県白河市大信隈戸",
+                "city_code": 7205,
+                "place": "神社　参道入り口",
+                "type": [
+                    "月待塔",
+                    "十九夜塔"
+                ],
+                "built_year": "昭和十七年",
+                "built_year_ce": 1942,
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「十九夜供養塔」"
+                ],
+                "image": [
+                    "iWWU4omGmco8ayRf528iPpmVhst6DXJUs5Fgmbxk.jpg",
+                    "hem4krPbJTUDc1dQvoqUiQLmHBkBFz69potbRnQ3.jpg",
+                    "fJ2SKXF0MvmaPX0HBiJ0HFwdQx6dvkp32BoJXA5p.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55406174
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43540,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.18504,
+                    37.230789
+                ]
+            },
+            "properties": {
+                "contributor": "holly_b503",
+                "created_at": "2026-12-06",
+                "address": "福島県白河市大信隈戸",
+                "city_code": 7205,
+                "place": "神社　参道入り口",
+                "type": [
+                    "月待塔",
+                    "十九夜塔"
+                ],
+                "built_year": "明和六己丑年",
+                "built_year_ce": 1769,
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「十九夜供羪」"
+                ],
+                "image": [
+                    "5J5wFvG4OuctHYYVjuWwcm21fdfsOXSGdPormxdk.jpg",
+                    "KidPkGx27PXrccD20TO8ehVrAPCf6zk8zRBoFPCf.jpg"
+                ],
+                "photo_date": "2026-11-02",
+                "mesh_code": 55406174,
+                "figure": "子安観音"
+            }
         }
     ]
 }
