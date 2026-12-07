@@ -1108042,6 +1108042,2273 @@
                 "mesh_code": 55406174,
                 "figure": "子安観音"
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43541,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.040864,
+                    36.34338
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市久地楽",
+                "city_code": 8227,
+                "place": "舟付薬師堂",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "慶応2",
+                "built_year_ce": 1866,
+                "image": [
+                    "l1s9xJnafVqxTSCFWYj4gAYW57WShgeVnn70rwYq.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54404013
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43542,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.041729,
+                    36.331808
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市三郷",
+                "city_code": 8227,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "享和3",
+                "built_year_ce": 1803,
+                "image": [
+                    "bbzby9MqEVeCvSFVd6fWYimguSMht2nhWPxMgI4J.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403093
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43543,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.050843,
+                    36.331648
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市三郷",
+                "city_code": 8227,
+                "place": "雲照寺不動尊",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "昭和55",
+                "built_year_ce": 1980,
+                "image": [
+                    "5V0uUru7rnUtVVIlEXHuSytAHttBK8rIBvIfy6Qz.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403094
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43544,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.050693,
+                    36.331674
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市三郷",
+                "city_code": 8227,
+                "place": "雲照寺不動尊",
+                "type": [
+                    "三日月塔"
+                ],
+                "built_year": "明治年間",
+                "image": [
+                    "zy5i0xHR2YaUU40ANdyVos5WeqcfgKoIbYKtneNR.jpg",
+                    "xyOj8a9DIgU0L4PyTzdHhK5mph59tDmkK35gUufY.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403094
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43545,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.05102,
+                    36.328912
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市三郷",
+                "city_code": 8227,
+                "place": "共同墓地",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政6",
+                "built_year_ce": 1794,
+                "image": [
+                    "K8P1AymXgFLIrGXZgaHdWyUJ7QPHw6dNGqJ7thWE.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403094
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43546,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.051015,
+                    36.328912
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市三郷",
+                "city_code": 8227,
+                "place": "共同墓地",
+                "type": [
+                    "三日月塔"
+                ],
+                "comment": [
+                    "天保年間の造立か。"
+                ],
+                "image": [
+                    "ad2qejnh7Q70yBe5V90rhMVMK8Z8Z00CFQqQ9tNV.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403094
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43547,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.051009,
+                    36.328912
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市三郷",
+                "city_code": 8227,
+                "place": "共同墓地",
+                "type": [
+                    "月待塔"
+                ],
+                "comment": [
+                    "十九夜塔か？"
+                ],
+                "image": [
+                    "Ya45eRGXfBhmlxY1kUUUT5VyrBhR1dTpDljOHxUp.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403094
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43548,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.058068,
+                    36.325392
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市大国玉",
+                "city_code": 8231,
+                "type": [
+                    "三日月塔",
+                    "道標"
+                ],
+                "image": [
+                    "H5BQKH1bHNeAhdlHnfMPzDdrm9j0mAJDsUHlYr2Q.jpg",
+                    "vjEkIHG1jYE5KUvzRO7dusuUplQxfrTLjV2aGRSB.jpg",
+                    "Y1eWIPfBGsxdgMtp2LaLMhkc9MG2NNNdmYJFGivP.jpg",
+                    "e0aX4C9beFEiNjOBMGwmQGQbOsiMB4D2nu98VUWO.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403094
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43549,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.060911,
+                    36.322708
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市大国玉",
+                "city_code": 8231,
+                "place": "将門薬師堂",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "GE3iHd9b1sgTzE7OArKNVfYRPYOC1RqaPfjl9VT3.jpg",
+                    "Ru3AukqBtrKMvB0cp8jnA2UyLI5ZmdakrbDHcQwi.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403084
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43550,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.057411,
+                    36.321617
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市金敷",
+                "city_code": 8231,
+                "type": [
+                    "道標"
+                ],
+                "built_year": "宝永1",
+                "built_year_ce": 1704,
+                "image": [
+                    "3CypAKzhUVMkY72r0BuwX4YYcZGwpiDWoRnjF4kJ.jpg",
+                    "DnDsVzcYK4BNmsdkuFB7tL0jo2RmAbZN9XmBVR6Z.jpg",
+                    "O2MuCkbCV0SVi2mZF2zQYHWyiTvaKnbREmuecRmM.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403084
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43551,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055467,
+                    36.322032
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市金敷",
+                "city_code": 8231,
+                "place": "五祐神社",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "UqooE5IECBCzG2sTExvHa8s3G32XUB8jWXglsSYC.jpg",
+                    "yOiMGPZe7fhLtlxBpd3kv1kXQRtsRT4fo7TNx79F.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403084
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43552,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.057376,
+                    36.313158
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町上谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政6",
+                "built_year_ce": 1794,
+                "image": [
+                    "WTbE2yB2cKpmBf4ca1ZmM7cKRuueP5oq03WicyXN.jpg",
+                    "kkHzA07steeaKM0j8sLD4AMFzFQRasW4tmhS4u3X.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403074
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43553,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.059249,
+                    36.311269
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町上谷貝",
+                "city_code": 8231,
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "昭和55",
+                "built_year_ce": 1980,
+                "image": [
+                    "b79b8CbBJRAdi2h6nH7HAwOBxkJHjADjE30ZnG9E.jpg",
+                    "aegl8pafFHg61uN0Dt5HoCOUdm3rxlTWQy1xFTXR.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403074
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43554,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.057795,
+                    36.303388
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町上谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政10",
+                "built_year_ce": 1798,
+                "image": [
+                    "OXxvk8gWCNC8lYtBRoGP7fm6xwj1358BU8mcpNHi.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403064
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43555,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.061202,
+                    36.301719
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町上谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "comment": [
+                    "36.30124, 140.06339付近から移設"
+                ],
+                "image": [
+                    "fm9ObsiGdfKiXL7BbzgvkPBnHicc3qzA4yLVXMSn.jpg",
+                    "e3DXs9Et7xJE9L2YcoHCHoPok2B4lto7IFAdB3xR.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403064,
+                "built_year": "慶応2",
+                "built_year_ce": 1866
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43556,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.061196,
+                    36.301719
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町上谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政4",
+                "built_year_ce": 1792,
+                "comment": [
+                    "36.30124, 140.06339付近から移設"
+                ],
+                "image": [
+                    "AozkqbN6AGCfFltpyAy1wWib11W9RijmQzoZjhlv.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403064
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43557,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.065995,
+                    36.301257
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町上谷貝",
+                "city_code": 8231,
+                "type": [
+                    "道標"
+                ],
+                "built_year": "正徳4",
+                "built_year_ce": 1714,
+                "image": [
+                    "rf6BPfxzmAtPTDu41mZKXM6HyI47gYcsGIM6xF5t.jpg",
+                    "AsKYz2QTdaEAXEhWsGBg2RzOm5FhkWyqoFQ7QLAn.jpg",
+                    "pctH8RbIeQJulyky8t5nsx4EcYj7l7RIEKjSNn4r.jpg",
+                    "xUDCzEgyZLmegrOluWvY8Lbr568acrdGRlB7NZS2.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403065
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43558,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.066958,
+                    36.301434
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町東矢貝",
+                "city_code": 8231,
+                "place": "眼徳寺",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "WWuzKkaX5oglqNWHjMtvR9VfdvHi2ICM4FtIgZ88.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403065
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43559,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.059324,
+                    36.295809
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文政9",
+                "built_year_ce": 1826,
+                "image": [
+                    "Y3qtCSBVNDQZKTnfrsHVGAdXqwPckevQ30MUMKCy.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403054
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43560,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.059319,
+                    36.295809
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文化1",
+                "built_year_ce": 1804,
+                "image": [
+                    "xdymbafTuNMnIfXp2tfw5jH7bQVPBcb2VsfJaSUn.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403054
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43561,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.059314,
+                    36.295809
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "庚申塔"
+                ],
+                "principal": "青面金剛",
+                "image": [
+                    "wTGZewkSCTWu61NfwOMjiPkJZmMyZfQkiDF2Vy1h.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403054,
+                "built_year": "文化13",
+                "built_year_ce": 1816
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43562,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.060235,
+                    36.290554
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "慶応2",
+                "built_year_ce": 1866,
+                "image": [
+                    "GtkwP1TkgtUYN756ajGXUhOLnTlfwRc5WqlSFhkL.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43563,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055929,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "明治24",
+                "built_year_ce": 1891,
+                "image": [
+                    "1E8sX0s4jCezAtmkyATrst9WykvxkjJ1adBJ1Exz.jpg",
+                    "yA76g5t2wibEM8kYp3rvWWg8REvBFpSkD5l8lMUx.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43564,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055923,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "明治24",
+                "built_year_ce": 1891,
+                "comment": [
+                    "「下弦月神」銘"
+                ],
+                "image": [
+                    "PdeJ9YM0pGKN9gyYc8921LOIpiC6vsZvtc0YMScW.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43565,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055918,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "EGnD54zErUNkkoPyhEmjhOm2WYhZzGkwZOUZIeCa.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43566,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055913,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "cW6eb56ddMY1f2PWcuYXZu901xpKyMnU17RV8qPc.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43567,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055907,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "明治26",
+                "built_year_ce": 1893,
+                "comment": [
+                    "峯おふじ山頂上"
+                ],
+                "image": [
+                    "XsttelKHRGcny1232PUl74E2TuQyxXcMii7Pt1Eh.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43568,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055902,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "kgUwjJuHYdOQc8z1y6UzAr2SLo7vvwmM0zV9asmk.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044,
+                "comment": [
+                    "峯おふじ山山頂北側"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43569,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055896,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "pjjP8D4pjjUEbeHkVG4Px4ruCww9lcZbhImJdjDm.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43570,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055891,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "Z80IWtPl7wQYreICWf4Arwote6boNxg0f3fCiaTI.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43571,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055886,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "comment": [
+                    "「月読尊」銘"
+                ],
+                "image": [
+                    "69HWhy0kPReMXFqu5bVDFk9VqAiuKSclMKh1mEjQ.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43572,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.05588,
+                    36.290431
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "峯おふじ山",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "g60i8JjfWJ1tCwVhjHASlIzyaeTnZrAzR7y8SxQV.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43573,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055049,
+                    36.294949
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政12",
+                "built_year_ce": 1800,
+                "image": [
+                    "AMyLGnw3aU43YoI9sH48js05I5tSSqmkJpyFqvyf.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403054,
+                "place": "北島墓地"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43574,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055043,
+                    36.294949
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "place": "北島墓地",
+                "type": [
+                    "十九夜塔"
+                ],
+                "built_year": "延享2",
+                "built_year_ce": 1745,
+                "figure": "如意輪観音",
+                "image": [
+                    "pYJfAHMMusLXo3Eu95ePGr0AolndSHnybJJyqXuk.jpg",
+                    "094qcaoBKUPcaq81RnuTjXxVRHiGpyX1erQwAOO4.jpg",
+                    "IsLfeZzJXxK7CPYS2BFx02I7AHQ5q82FOsEIh3MZ.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403054
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43575,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.063605,
+                    36.278448
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町細芝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政2",
+                "built_year_ce": 1790,
+                "image": [
+                    "60tU67dGS2elwNyQx3pyWNkw5MR7r65L3tDLQaFj.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403035
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43576,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.066187,
+                    36.280053
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町細芝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "inD0XNxOw6QWUc7deVTsVJ0xLEAs4dyzVBNhqk9E.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403035,
+                "comment": [
+                    "銘はかろうじて読むことができる。"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43577,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.057736,
+                    36.279408
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "十九夜塔"
+                ],
+                "built_year": "享保17",
+                "built_year_ce": 1732,
+                "figure": "如意輪観音",
+                "comment": [
+                    "光明真言塔を兼ねる。"
+                ],
+                "image": [
+                    "p0ZRmEnFwUM8mXqtAVjtxX19UfiO7G9rqxkEjXc6.jpg",
+                    "zIhH2BRlvtXuBOfqHiaa7q9EmMbdXCUgV2yjzJwO.jpg",
+                    "fu5UCo6wP0ExiecJ6l1yA5sE5il97fk4juDZY4ef.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403034
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43578,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.054437,
+                    36.274258
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県筑西市宮後",
+                "city_code": 8227,
+                "type": [
+                    "道標"
+                ],
+                "built_year": "安永9",
+                "built_year_ce": 1780,
+                "figure": "地蔵",
+                "comment": [
+                    "台座に道標銘"
+                ],
+                "image": [
+                    "59rYGscCBYce6rkfVXBmwdT1GwV9yntsr9KSSYIs.jpg",
+                    "xt2rTFuR220lENw7cZzZFksHXNsp2gRMWwjyGiyg.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403024
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43579,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.055467,
+                    36.28023
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文化12",
+                "built_year_ce": 1815,
+                "image": [
+                    "WWQJjI7c31RY9ZAHzPcMBSH7lRCJ9RcQKTqtyZ1a.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403034
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43580,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.056921,
+                    36.281186
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "道標"
+                ],
+                "built_year": "大正15",
+                "built_year_ce": 1926,
+                "principal": "馬頭観音",
+                "image": [
+                    "6H3C9mfLRm117ni6hmEFwYzZOimMP35NgIfX1kGp.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403034
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43581,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.053418,
+                    36.284226
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "天明5",
+                "built_year_ce": 1785,
+                "image": [
+                    "9Qvl7p6ABeGDtopnpqowE79ABEwAYAI0LR2rg0Gi.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43582,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.053413,
+                    36.284226
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町下谷貝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文政10",
+                "built_year_ce": 1827,
+                "image": [
+                    "3LIwdhwcHYOvTh3Di7tOYYIFN0fJUCWr1DiKgzbO.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403044
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43583,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.061844,
+                    36.283071
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町細芝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政6",
+                "built_year_ce": 1794,
+                "image": [
+                    "0mssSrHxfO2086E7Rje6iQuNKUI5MmPZFwmkdr9G.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403034
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43584,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.061958,
+                    36.28308
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町細芝",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "天保3",
+                "built_year_ce": 1832,
+                "comment": [
+                    "造立年は「真壁町の石仏・石塔 : 野の仏」による。"
+                ],
+                "image": [
+                    "nJSMDaao3H4PCRVmL2aZzWr5s4LGPfBMUicmyEKO.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403034
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43585,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.070977,
+                    36.2753
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町源法寺",
+                "city_code": 8231,
+                "type": [
+                    "三日月塔"
+                ],
+                "built_year": "天保8",
+                "built_year_ce": 1837,
+                "image": [
+                    "9ckLJwIydPRRaM46dZNhoWtTHGkxUqKz6xcZAk1j.jpg",
+                    "cwRVkCCRUkDGKkQpeeAJfv3MCeGmaKmbIuJgIbTD.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403035
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43586,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.070875,
+                    36.274446
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町源法寺",
+                "city_code": 8231,
+                "type": [
+                    "十九夜塔"
+                ],
+                "built_year": "享保19",
+                "built_year_ce": 1734,
+                "figure": "如意輪観音",
+                "comment": [
+                    "造立年は「真壁町の石仏・石塔 : 野の仏」による。\r\n資料では「□□夜念仏講中□□安楽所祈□」の銘とあるが、現状では「講中」しか確認できない。元は十九夜塔であったと考えられる。\r\n旧真壁町西部には二十三夜塔と並んで建てられた、十九夜塔と思われる如意輪観音が多くあるが、銘が摩滅して確認できない。"
+                ],
+                "image": [
+                    "LjmKgJQqBDTDFmgG4qbbp887pe1BTZ1mIbpfet4Y.jpg",
+                    "xb56aL5rmhIVsAlbm62lHtdoHRjveRdooY49hyqp.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403025
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43587,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.070874,
+                    36.274444
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町源法寺",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文化10",
+                "built_year_ce": 1813,
+                "image": [
+                    "cRT4Q7nhFsyo6ANMqylptxv0rA5sRzYYNR6Ucqvn.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403025
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43588,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.07067,
+                    36.272221
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町源法寺",
+                "city_code": 8231,
+                "type": [
+                    "道標"
+                ],
+                "built_year": "寛政12",
+                "built_year_ce": 1800,
+                "image": [
+                    "kE8NKWBGaCE24T3slcPZ2cYgJ8zL3e8ZP7D204tS.jpg",
+                    "m73bz4UCUkhvVakrhVMsFlOsNK9T1DuEoaSdIblA.jpg",
+                    "doZXn3lCGnAJB6FknpF3ELuSGYknseILY0dHnWgD.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403025,
+                "comment": [
+                    "カンマン種字\r\n百万遍供養塔"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43589,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.074722,
+                    36.27322
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町源法寺",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔",
+                    "道標"
+                ],
+                "built_year": "寛政4",
+                "built_year_ce": 1792,
+                "image": [
+                    "TjHEScjmb7xT8kVqWO0ZLXB5G7iLmBIU2O9MQ6DI.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403025
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43590,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.080723,
+                    36.276969
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町塙世",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "cXN7sllm4D1VUq3fmtMalpFhHt53tKNTFRcGSmhN.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403036
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43591,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.083641,
+                    36.278595
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町塙世",
+                "city_code": 8231,
+                "place": "八柱神社下",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "figure": "勢至菩薩",
+                "image": [
+                    "8j3T182yavdWTnTIyzECrLPLTHoReKffzuG0pSFK.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403036
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43592,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.084729,
+                    36.280928
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町塙世",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "明治14",
+                "built_year_ce": 1881,
+                "image": [
+                    "hD6xZXZ4XltLIVerUx1MWiCMCtzW9wb8uMBlfnp6.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403036
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43593,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.085782,
+                    36.27959
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町塙世",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "j8DuIA1z6lY6amRcBRNe48U6OEL3BMF8urxpShJJ.jpg",
+                    "TUr6vnVAPQwV5oE6llXSk1esBN4UdCboDgWDgRab.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403036
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43594,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.094068,
+                    36.27418
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町飯塚",
+                "city_code": 8231,
+                "type": [
+                    "十九夜塔"
+                ],
+                "built_year": "寛政7",
+                "built_year_ce": 1795,
+                "image": [
+                    "TM1EcqHws57XjdvkaD78LBEpgyhzUrydpVyLacx3.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027,
+                "place": "おふじ権現古墳下"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43595,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.094064,
+                    36.27418
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町飯塚",
+                "city_code": 8231,
+                "place": "おふじ権現古墳下",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政6",
+                "built_year_ce": 1794,
+                "image": [
+                    "UH5o0Pum2zsGfDftaAYl7xFj2KIoV8Sw65xXEV0j.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43596,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.094059,
+                    36.27418
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町飯塚",
+                "city_code": 8231,
+                "place": "おふじ権現古墳下",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "明治24",
+                "built_year_ce": 1891,
+                "image": [
+                    "JjyxiBl3JowAIAYTP95RID2cDbdWm5ZFhBmlh7N8.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43597,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.094054,
+                    36.27418
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町飯塚",
+                "city_code": 8231,
+                "place": "おふじ権現古墳下",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "寛政12",
+                "built_year_ce": 1800,
+                "image": [
+                    "MQtBcnhdZxz3AdDqXvloYOKnNE3VDaOOxWnboRew.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43598,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.094048,
+                    36.27418
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町飯塚",
+                "city_code": 8231,
+                "place": "おふじ権現古墳下",
+                "type": [
+                    "三日月塔"
+                ],
+                "image": [
+                    "BJQ7s6Xs3EVBcOvKfCsR4y5huq6JEUnhWNHmGdBw.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43599,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.094043,
+                    36.27418
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町飯塚",
+                "city_code": 8231,
+                "place": "おふじ権現古墳下",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "image": [
+                    "TmdvWvK6GyxtKeMUCHgE9SVJSRXfAViBaRTRsZ3Y.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43600,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.094037,
+                    36.27418
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町飯塚",
+                "city_code": 8231,
+                "place": "おふじ権現古墳下",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "安政7",
+                "built_year_ce": 1860,
+                "image": [
+                    "sTkf0iJborm72maRmeAmDmRQPXKS0zz13Z6WpgOM.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43601,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.093417,
+                    36.271862
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "place": "田村神社",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文政8",
+                "built_year_ce": 1825,
+                "image": [
+                    "W1pshFZ4MzPqbeZK97ZAWyEAIS1EKixFQpt5cpXr.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43602,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.093415,
+                    36.271862
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "place": "田村神社",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文化7",
+                "built_year_ce": 1810,
+                "image": [
+                    "q2m4CAJqYVvJUxjwTgIQmMtMZacoG7YV0eU0gR1Q.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43603,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.091876,
+                    36.270759
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "明治23",
+                "built_year_ce": 1890,
+                "image": [
+                    "mnxtQ32dyAmmNe92lujS067nhols3PHZ5XiRqYIM.jpg",
+                    "CarFLqfkLIERuU0HDaA2yKA6gTaIBbkvO6NqT5C2.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43604,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.087638,
+                    36.270249
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町伊佐々",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "安永8",
+                "built_year_ce": 1779,
+                "image": [
+                    "itPn9CTNDqTuraQecFfEZpHQ9nm7JSAxJTLRuuKM.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027,
+                "place": "鹿島香取神社"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43605,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.087724,
+                    36.270383
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町伊佐々",
+                "city_code": 8231,
+                "place": "鹿島香取神社",
+                "type": [
+                    "庚申塔"
+                ],
+                "image": [
+                    "0rlXmOrwWkROJ46vkfLth6lHjUZf4VhantT7oQfi.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403027,
+                "built_year": "明治33",
+                "built_year_ce": 1900
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43606,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.097422,
+                    36.265184
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "place": "愛宕神社",
+                "type": [
+                    "庚申塔"
+                ],
+                "figure": "青面金剛",
+                "image": [
+                    "LWtJc3jMtUTzr3uZRgujYmQh8b8hVRLQYuMGkLlU.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403017
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43607,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.099622,
+                    36.265616
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "place": "多賀神社",
+                "type": [
+                    "十九夜塔"
+                ],
+                "built_year": "明和6",
+                "built_year_ce": 1769,
+                "image": [
+                    "Fg2O4BpVZkzFFxxDCxlu8FfHl3JiNBOv4bAGIsUm.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403017
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43608,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.099616,
+                    36.265616
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "place": "多賀神社",
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "寛政6",
+                "built_year_ce": 1794,
+                "image": [
+                    "bada2TaQyuL6wS7LsiCC8q0ojn2V7tuQENFSROCx.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403017
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43609,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.10747,
+                    36.264782
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町山尾",
+                "city_code": 8231,
+                "type": [
+                    "三日月塔"
+                ],
+                "built_year": "天保11",
+                "built_year_ce": 1840,
+                "comment": [
+                    "「三日月読尊」銘"
+                ],
+                "image": [
+                    "uDgn7yHl5Cv2y5VySDwb6OyRTCz8edxohtsssuwk.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403018
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43610,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.107465,
+                    36.264782
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町山尾",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文化5",
+                "built_year_ce": 1808,
+                "image": [
+                    "uxrtsnCqKP7dqs4LRThzkdUg4aLSYFUo581sTsXb.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403018
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43611,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.107459,
+                    36.264782
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町山尾",
+                "city_code": 8231,
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "文化14",
+                "built_year_ce": 1817,
+                "comment": [
+                    "造立年は「真壁町の石仏・石塔 : 野の仏」による。"
+                ],
+                "image": [
+                    "o8yZd79zb5VM7Lq9oE5bj6NqvVUxzz43s0qBOlUy.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403018
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43612,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.108672,
+                    36.263579
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町山尾",
+                "city_code": 8231,
+                "type": [
+                    "三日月塔"
+                ],
+                "image": [
+                    "TnwfYfScXHILZwP2DHUIxEUUQbNJq0qwA5Q9r2H4.jpg",
+                    "C3Wd7gGSN5BWHa4aywdbFPXkbu2wuH53E8uYxf1G.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403018,
+                "comment": [
+                    "ウン種字\r\n「三日月天子」銘",
+                    "造立年は「真壁町の石造物 : 寺社編」による。"
+                ],
+                "built_year": "天保15",
+                "built_year_ce": 1844
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43613,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.108666,
+                    36.263579
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町山尾",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "文化9",
+                "built_year_ce": 1812,
+                "comment": [
+                    "造立年は「真壁町の石仏・石塔 : 野の仏」による。"
+                ],
+                "image": [
+                    "SFJTS7sZaC6iriqabsaagKruAGoDwk4yDqCmKMAK.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403018
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43614,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.107186,
+                    36.263834
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町山尾",
+                "city_code": 8231,
+                "type": [
+                    "道標"
+                ],
+                "built_year": "昭和8",
+                "built_year_ce": 1933,
+                "comment": [
+                    "造立年は「真壁町の石仏・石塔 : 野の仏」による。"
+                ],
+                "image": [
+                    "8if0S54Z1mjVR3vhS1otpPmd24GUs3Z6PuXrKL3C.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403018
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43615,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.107561,
+                    36.257969
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "天明8",
+                "built_year_ce": 1788,
+                "image": [
+                    "PABrbraD3FMfmNIR5KX12FzVbDfJh1Vl8F6gPQNa.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403008
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43616,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.109016,
+                    36.256172
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "正徳6",
+                "built_year_ce": 1716,
+                "figure": "青面金剛",
+                "comment": [
+                    "造立年は「真壁町の石仏・石塔 : 野の仏」による。"
+                ],
+                "image": [
+                    "houP4GsLo5UPVzbUUnsPjBaO5QpdI9vKvfa7oDaS.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403008
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43617,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.109015,
+                    36.256169
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "万延1",
+                "built_year_ce": 1860,
+                "image": [
+                    "OPDPmqcewripqZRzWnZQsRvuOv7znVVUhjKhJ89Y.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403008
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43618,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.102304,
+                    36.262506
+                ]
+            },
+            "properties": {
+                "contributor": "sekinema",
+                "created_at": "2026-12-07",
+                "address": "茨城県桜川市真壁町田",
+                "city_code": 8231,
+                "type": [
+                    "二十三夜塔"
+                ],
+                "built_year": "天保10",
+                "built_year_ce": 1839,
+                "comment": [
+                    "造立年は「真壁町の石仏・石塔 : 野の仏」による。"
+                ],
+                "image": [
+                    "aQunBDaGDoTHg64Vo40rrpHydLJse1P1ZfR4MAFV.jpg"
+                ],
+                "photo_date": "2026-12-06",
+                "mesh_code": 54403018
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43619,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.689002,
+                    35.674027
+                ]
+            },
+            "properties": {
+                "contributor": "やぶじ～３",
+                "created_at": "2026-12-07",
+                "address": "東京都渋谷区代々木５丁目３４",
+                "city_code": 13113,
+                "place": "墓地",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "宝永五年",
+                "built_year_ce": 1708,
+                "figure": "青面金剛",
+                "comment": [
+                    "八臂 　頭に馬頭"
+                ],
+                "image": [
+                    "fyNwFFbcapNHIw3o0gc8McoCqgvLTcdB13wFECNq.jpg"
+                ],
+                "photo_date": "2026-12-05",
+                "mesh_code": 53394505
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43620,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    139.689002,
+                    35.674027
+                ]
+            },
+            "properties": {
+                "contributor": "やぶじ～３",
+                "created_at": "2026-12-07",
+                "address": "東京都渋谷区代々木５丁目３４",
+                "city_code": 13113,
+                "place": "墓地",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "宝暦十年",
+                "built_year_ce": 1760,
+                "figure": "青面金剛",
+                "comment": [
+                    "近寄れず柵外から撮影"
+                ],
+                "image": [
+                    "2HHTfqfMN7D9PpyKeRSNKC4dA2tZDmIGoa43uNh4.jpg",
+                    "HBUU6X64KBKSb6t3xJNEoxbk9wqgNVMjMLN5BwR9.jpg"
+                ],
+                "mesh_code": 53394505
+            }
         }
     ]
 }
