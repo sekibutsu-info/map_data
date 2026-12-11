@@ -1110378,6 +1110378,99 @@
                 "photo_date": "2026-12-10",
                 "mesh_code": 57402127
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43623,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.123735,
+                    38.211284
+                ]
+            },
+            "properties": {
+                "contributor": "あべまき",
+                "created_at": "2026-12-11",
+                "address": "山形県西置賜郡白鷹町大字萩野",
+                "city_code": 6402,
+                "place": "天神様",
+                "type": [
+                    "庚申塔"
+                ],
+                "built_year": "明治４４",
+                "built_year_ce": 1911,
+                "comment": [
+                    "「庚申塔」"
+                ],
+                "image": [
+                    "7MHZJcqyJlk4eyECxxM6i9GB2SOMPts3kCmvJAFV.jpg",
+                    "vzUrR474BIyG0aaWGB54jYsNbEGucUiGqx0EWWIU.jpg"
+                ],
+                "photo_date": "2026-12-10",
+                "mesh_code": 57402059
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43624,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.135688,
+                    38.199751
+                ]
+            },
+            "properties": {
+                "contributor": "あべまき",
+                "created_at": "2026-12-11",
+                "address": "山形県西置賜郡白鷹町大字滝野",
+                "city_code": 6402,
+                "place": "地蔵堂",
+                "type": [
+                    "月待塔",
+                    "二十三夜塔"
+                ],
+                "project": [
+                    "月待ビンゴ"
+                ],
+                "comment": [
+                    "「廿三夜」"
+                ],
+                "image": [
+                    "3hO1kalR8LygHup8zLWdANWemyfKCujILtu1B9e8.jpg",
+                    "qCsPYH2YkGktnMGNmEAOM3MAsKHSoNTPcuZCCQx4.jpg",
+                    "ajFWtDmj1J8hi6UDjQwatpChx82avX1NvvwDLIU9.jpg"
+                ],
+                "photo_date": "2026-12-10",
+                "mesh_code": 57402130
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43625,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.005983,
+                    35.13057
+                ]
+            },
+            "properties": {
+                "contributor": "柚子花梨",
+                "created_at": "2026-12-11",
+                "address": "千葉県鴨川市細野",
+                "city_code": 12223,
+                "type": [
+                    "庚申塔"
+                ],
+                "figure": "青面金剛",
+                "image": [
+                    "fb9Il6Xqsg3MMzd3k4317spJfsc9LE0kZtF4iwgJ.jpg"
+                ],
+                "photo_date": "2026-12-11",
+                "mesh_code": 52405050
+            }
         }
     ]
 }
