@@ -1113190,6 +1113190,39 @@
                 "photo_date": "2026-12-10",
                 "mesh_code": 57402127
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43719,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.135711,
+                    38.199743
+                ]
+            },
+            "properties": {
+                "contributor": "あべまき",
+                "created_at": "2026-12-15",
+                "address": "山形県西置賜郡白鷹町大字滝野",
+                "city_code": 6402,
+                "place": "地藏堂",
+                "type": [
+                    "日待塔",
+                    "甲子塔"
+                ],
+                "built_year": "宝暦十三",
+                "built_year_ce": 1763,
+                "comment": [
+                    "「甲子供羪塔」"
+                ],
+                "image": [
+                    "6PuOh9lHnUISYwXJehCdtlvfrbQLGk28YBEtyGHm.jpg",
+                    "ULLvFT8fdH8HMoNlQJYdW0XO8BnfkqrGMKjvpGn2.jpg"
+                ],
+                "photo_date": "2026-12-10",
+                "mesh_code": 57402130
+            }
         }
     ]
 }
