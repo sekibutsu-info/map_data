@@ -1110502,7 +1110502,9 @@
                 ],
                 "photo_date": "2026-12-10",
                 "mesh_code": 57402141,
-                "place": "旧街道路傍"
+                "place": "旧街道路傍",
+                "built_year": "文政九",
+                "built_year_ce": 1826
             }
         },
         {
@@ -1113255,6 +1113257,69 @@
                 ],
                 "photo_date": "2026-12-10",
                 "mesh_code": 57402130
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43721,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.139419,
+                    38.200139
+                ]
+            },
+            "properties": {
+                "contributor": "あべまき",
+                "created_at": "2026-12-17",
+                "address": "山形県西置賜郡白鷹町大字滝野",
+                "city_code": 6402,
+                "place": "旧街道路傍",
+                "type": [
+                    "出羽三山塔",
+                    "湯殿山塔"
+                ],
+                "comment": [
+                    "「湯殿山」"
+                ],
+                "image": [
+                    "gE5NeSlREV3LcSJHJNXkultICW4yARz0OqNI3Nuw.jpg"
+                ],
+                "photo_date": "2026-12-10",
+                "mesh_code": 57402141
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43722,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.307819,
+                    38.211759
+                ]
+            },
+            "properties": {
+                "contributor": "あべまき",
+                "created_at": "2026-12-17",
+                "address": "山形県山形市大字片谷地",
+                "city_code": 6201,
+                "place": "地蔵寺",
+                "type": [
+                    "出羽三山塔",
+                    "湯殿山塔"
+                ],
+                "built_year": "安政四",
+                "built_year_ce": 1857,
+                "comment": [
+                    "「湯殿山　蔵王山　燈」"
+                ],
+                "image": [
+                    "TA4WySDFD53Qfbw2T7POoaknoQX175WGnmbP5O9w.jpg",
+                    "PZSPQnyeldqjW3ncGEqI03LAoq9ZBsMxCMQjdcn4.jpg"
+                ],
+                "photo_date": "2026-12-17",
+                "mesh_code": 57402254
             }
         }
     ]
