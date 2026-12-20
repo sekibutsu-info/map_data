@@ -1113418,6 +1113418,66 @@
                 "photo_date": "2026-12-10",
                 "mesh_code": 57402059
             }
+        },
+        {
+            "type": "Feature",
+            "id": 43726,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.123738,
+                    38.211279
+                ]
+            },
+            "properties": {
+                "contributor": "あべまき",
+                "created_at": "2026-12-20",
+                "address": "山形県西置賜郡白鷹町大字萩野",
+                "city_code": 6402,
+                "place": "天神様",
+                "type": [
+                    "日待塔",
+                    "庚申塔"
+                ],
+                "built_year": "大正１４",
+                "built_year_ce": 1925,
+                "comment": [
+                    "「庚申」"
+                ],
+                "image": [
+                    "Tu53NJZrQrmMaz1fnKWisdwlFlP7k0hqKmNaIpUf.jpg"
+                ],
+                "photo_date": "2026-12-10",
+                "mesh_code": 57402059
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43727,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    140.168266,
+                    37.123385
+                ]
+            },
+            "properties": {
+                "contributor": "qqakko",
+                "created_at": "2026-12-20",
+                "address": "福島県西白河郡西郷村大字小田倉",
+                "city_code": 7461,
+                "type": [
+                    "道祖神塔"
+                ],
+                "built_year": "文政四年",
+                "built_year_ce": 1821,
+                "image": [
+                    "AYqIhEUb0qIgc4G6fKIXVApAPPQGCMSXAuDGMxxR.jpg",
+                    "2K1Rccw08CP5HZF2BcNf6W83LkOHnqA8aQqvrDDj.jpg"
+                ],
+                "photo_date": "2026-12-19",
+                "mesh_code": 55405143
+            }
         }
     ]
 }
